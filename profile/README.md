@@ -2,10 +2,10 @@
 
 # 스터디클럽
 
-미국 · 캐나다 · 한국 개발자가 모인 무료 온라인 스터디 커뮤니티예요.
+미국 · 캐나다 · 한국의 개발자, 기획자, 디자이너, 마케터 등 IT 직군이 함께하는 온라인 스터디 커뮤니티예요.
 이력서 · 코딩 인터뷰 · 시스템 디자인 · AI 스터디로 현직자와 함께 해외취업을 준비해요.
 
-A free online study community for developers in the US, Canada, and Korea.
+An online study community for developers, product managers, designers, marketers, and other tech professionals in the US, Canada, and Korea.
 
 [웹사이트](https://studyclub.life) · [디스코드](https://discord.gg/wKdMvFpSDp) · [인스타그램](https://www.instagram.com/studyclub.life/) · [유튜브](https://www.youtube.com/@studyclub_life) · [X](https://x.com/studyclub_life)
 
